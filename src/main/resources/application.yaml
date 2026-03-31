@@ -1,0 +1,10 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/soul?serverTimezone=Asia/Seoul
+    username: root
+    password: 219907
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
